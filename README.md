@@ -18,12 +18,13 @@
 - [traffic-simulator](https://github.com/Vanguardium/traffic-simulator): Traffic simulation, built as a group project. (Java)
 - [APP2000_G10_25](https://github.com/MarcusWHE/APP2000_G10_25): Web app built by a team of six, run with Scrum. (JavaScript · MongoDB · Express · React · Node)
 - [omabateq](https://github.com/lidoliver/omabateq): Headset battery + live Easy Effects equalizer (preset, curve, bypass, output level) for the Omarchy bar (QML · Quickshell · Omarchy)
+- [FriendLog](https://github.com/lidoliver/FriendLog): Better friends list for Wow Forever (Lua)
 
 **Now**
 
+- **FriendLog** (13 Dec): Friend cache and FriendLog window (Social UI style)
 - **omabateq** (25 Nov): Headset on/off shows within seconds; fix a bar missing the headset after reboot
 - **Gruppe11_MOB3000** (19 Nov): Legg til README med prosjektbeskrivelse og eget bidrag
-- **ps2-install** (19 Nov): install PS2 games over OPL's NBD Server (KDE frontend)
 
 **Stack**
 
