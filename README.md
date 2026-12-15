@@ -2,9 +2,12 @@
 
 <div align="center">
 <p>
-  <a href="https://github.com/lidoliver"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero-phone.svg" width="100%" align="top" alt="Oliver: bachelor in computer engineering, currently learning C" /></picture></a>
+  <a href="https://github.com/lidoliver"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero-phone.svg" width="100%" align="top" alt="Oliver: bachelor in computer engineering. Linux tools · game addons · retro hardware" /></picture></a>
   <a href="https://github.com/lidoliver?tab=repositories"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory-phone.svg" width="100%" align="top" alt="Projects on the memory card" /></picture></a>
   <a href="https://github.com/lidoliver"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/desk.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/desk-phone.svg" width="100%" align="top" alt="What I'm working on now, and my stack" /></picture></a>
+</p>
+<p>
+  <sub><a href="https://github.com/lidoliver/LevelLog">LevelLog</a> · <a href="https://github.com/lidoliver/FriendLog">FriendLog</a> · <a href="https://github.com/lidoliver/omabateq">omabateq</a> · <a href="https://github.com/lidoliver/ps2-install">ps2-install</a> · <a href="https://github.com/lidoliver/Gruppe11_MOB3000">Gruppe11_MOB3000</a> · <a href="https://github.com/MarcusWHE/APP2000_G10_25">APP2000_G10_25</a> · <a href="https://github.com/Vanguardium/traffic-simulator">traffic-simulator</a></sub>
 </p>
 </div>
 
@@ -13,22 +16,24 @@
 
 **Projects**
 
-- [Gruppe11_MOB3000](https://github.com/lidoliver/Gruppe11_MOB3000): Disc golf app. I built multiplayer game sessions, the friends system and push messaging. (Kotlin · Compose · Firebase · Node)
-- [ps2-install](https://github.com/lidoliver/ps2-install): Installs PS2 games onto the console's internal HDD over the network, from Linux. (Shell · Bash · C · NBD)
-- [traffic-simulator](https://github.com/Vanguardium/traffic-simulator): Traffic simulation, built as a group project. (Java)
-- [APP2000_G10_25](https://github.com/MarcusWHE/APP2000_G10_25): Web app built by a team of six, run with Scrum. (JavaScript · MongoDB · Express · React · Node)
-- [omabateq](https://github.com/lidoliver/omabateq): Headset battery + live Easy Effects equalizer (preset, curve, bypass, output level) for the Omarchy bar (QML · Quickshell · Omarchy)
-- [FriendLog](https://github.com/lidoliver/FriendLog): Better friends list for Wow Forever (Lua)
+- [LevelLog](https://github.com/lidoliver/LevelLog): Levelling guide and quest tracker for WoW Forever. Ranks zones and learns your pace. (Lua · QuestieDB)
+- [FriendLog](https://github.com/lidoliver/FriendLog): Better friends list for WoW Forever. Caches activity so offline friends stay useful. (Lua · WoW API)
+- [omabateq](https://github.com/lidoliver/omabateq): Headset & mouse battery plus live Easy Effects equalizer for the Omarchy bar. (QML · Quickshell · Omarchy)
+- [ps2-install](https://github.com/lidoliver/ps2-install): Installs PS2 games onto the console's internal HDD over OPL's NBD server, from Linux. (Shell · Bash · Python · NBD)
+- [Gruppe11_MOB3000](https://github.com/lidoliver/Gruppe11_MOB3000): Disc golf Android app. Built multiplayer game sessions, friends system and push messaging. (Kotlin · Compose · Firebase · Node)
+- [APP2000_G10_25](https://github.com/MarcusWHE/APP2000_G10_25): Full-stack web app built by a team of six, run with Scrum. (JavaScript · React · Node · MongoDB)
+- [traffic-simulator](https://github.com/Vanguardium/traffic-simulator): Interactive traffic simulation, built as a group project. (Java · Group project)
 
 **Now**
 
-- **FriendLog** (13 Dec): Friend cache and FriendLog window (Social UI style)
-- **omabateq** (25 Nov): Headset on/off shows within seconds; fix a bar missing the headset after reboot
+- **LevelLog** (12 commits · 14 Dec): Add Blizzard-style zone-grouped quest tracker and tracked-only World Map pins
+- **FriendLog** (2 commits · 13 Dec): Friend cache and FriendLog window (Social UI style)
+- **omabateq** (6 commits · 25 Nov): Headset on/off shows within seconds; fix a bar missing the headset after reboot
 - **Gruppe11_MOB3000** (19 Nov): Legg til README med prosjektbeskrivelse og eget bidrag
 
 **Stack**
 
-- Languages: Kotlin, Java, JavaScript, C, Bash
+- Languages: Kotlin, Lua, Java, JavaScript, Python, QML, C, Bash
 - Build: Jetpack Compose, Android, React, Node.js, Express, Firebase
 - Data: PostgreSQL, MongoDB
 - System: Arch Linux, Hyprland, Docker, Neovim, Git

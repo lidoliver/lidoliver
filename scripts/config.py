@@ -9,7 +9,7 @@ Projects also come from GitHub: see PROJECTS below.
 USERNAME = "lidoliver"
 NAME = "Oliver"
 TAGLINE = "bachelor in computer engineering"
-PROMPT = "currently learning C"
+FOCUS = "Linux tools · game addons · retro hardware"
 
 # The memory card: one save per project.
 #
@@ -20,46 +20,75 @@ PROMPT = "currently learning C"
 # account are listed here in full. Repos found only on GitHub come after these, oldest first.
 PROJECTS = [
     {
-        "name": "Gruppe11_MOB3000",
-        "url": "https://github.com/lidoliver/Gruppe11_MOB3000",
-        "icon": 0xE634, "tint": "#a98dff", "lang": "Kotlin",
-        "desc": "Disc golf app. I built multiplayer game sessions, the friends system and push messaging.",
-        "stack": "Compose · Firebase · Node",
+        "name": "LevelLog",
+        "url": "https://github.com/lidoliver/LevelLog",
+        "icon": 0xE620, "tint": "#7fd3ff", "lang": "Lua",
+        "desc": "Levelling guide and quest tracker for WoW Forever. Ranks zones and learns your pace.",
+        "stack": "Lua · QuestieDB",
+    },
+    {
+        "name": "FriendLog",
+        "url": "https://github.com/lidoliver/FriendLog",
+        "icon": 0xE620, "tint": "#ff8fb1", "lang": "Lua",
+        "desc": "Better friends list for WoW Forever. Caches activity so offline friends stay useful.",
+        "stack": "Lua · WoW API",
+    },
+    {
+        "name": "omabateq",
+        "url": "https://github.com/lidoliver/omabateq",
+        "icon": 0xF375, "tint": "#a98dff", "lang": "QML",
+        "desc": "Headset & mouse battery plus live Easy Effects equalizer for the Omarchy bar.",
+        "stack": "Quickshell · Omarchy",
     },
     {
         "name": "ps2-install",
         "url": "https://github.com/lidoliver/ps2-install",
         "icon": 0xE760, "tint": "#7fe3a6", "lang": "Shell",
-        "desc": "Installs PS2 games onto the console's internal HDD over the network, from Linux.",
-        "stack": "Bash · C · NBD",
+        "desc": "Installs PS2 games onto the console's internal HDD over OPL's NBD server, from Linux.",
+        "stack": "Bash · Python · NBD",
     },
     {
-        "name": "traffic-simulator",
-        "url": "https://github.com/Vanguardium/traffic-simulator",
-        "icon": 0xE738, "tint": "#ffb36b", "lang": "Java",
-        "desc": "Traffic simulation, built as a group project.",
-        "stack": "Java",
+        "name": "Gruppe11_MOB3000",
+        "url": "https://github.com/lidoliver/Gruppe11_MOB3000",
+        "icon": 0xE634, "tint": "#78a6ff", "lang": "Kotlin",
+        "desc": "Disc golf Android app. Built multiplayer game sessions, friends system and push messaging.",
+        "stack": "Compose · Firebase · Node",
     },
     {
         "name": "APP2000_G10_25",
         "url": "https://github.com/MarcusWHE/APP2000_G10_25",
         "icon": 0xE7BA, "tint": "#ffdd6b", "lang": "JavaScript",
-        "desc": "Web app built by a team of six, run with Scrum.",
-        "stack": "MongoDB · Express · React · Node",
+        "desc": "Full-stack web app built by a team of six, run with Scrum.",
+        "stack": "React · Node · MongoDB",
+        "meta": "group",
+    },
+    {
+        "name": "traffic-simulator",
+        "url": "https://github.com/Vanguardium/traffic-simulator",
+        "icon": 0xE738, "tint": "#ffb36b", "lang": "Java",
+        "desc": "Interactive traffic simulation, built as a group project.",
+        "stack": "Java · Group project",
+        "meta": "group",
     },
 ]
 
 # The "now" panel: the repos you pushed to most recently, newest first, each with the date
 # and its latest commit message (build.py: now_entries()). Same repos as the memory card,
-# so HIDDEN_REPOS and repos without a description stay out. Hand-written entries in
+# so HIDDEN_REPOS and unlisted repos without a description stay out. Hand-written entries in
 # NOW_PINNED, as (title, tag, line), go above them.
-NOW_COUNT = 3
+NOW_COUNT = 4
 NOW_PINNED: list[tuple[str, str, str]] = []
+ACTIVE_DAYS = 30
 
 STACK = {
-    "languages": [("Kotlin", 0xE634), ("Java", 0xE738), ("JavaScript", 0xE74E), ("C", 0xF0671), ("Bash", 0xE760)],
-    "build": [("Jetpack Compose", 0xE809), ("Android", 0xE70E), ("React", 0xE7BA), ("Node.js", 0xE718),
-              ("Express", 0xE7D3), ("Firebase", 0xE787)],
+    "languages": [
+        ("Kotlin", 0xE634), ("Lua", 0xE620), ("Java", 0xE738), ("JavaScript", 0xE74E),
+        ("Python", 0xE73C), ("QML", 0xF375), ("C", 0xF0671), ("Bash", 0xE760),
+    ],
+    "build": [
+        ("Jetpack Compose", 0xE809), ("Android", 0xE70E), ("React", 0xE7BA),
+        ("Node.js", 0xE718), ("Express", 0xE7D3), ("Firebase", 0xE787),
+    ],
     "data": [("PostgreSQL", 0xE76E), ("MongoDB", 0xE7A4)],
     "system": [("Arch Linux", 0xF303), ("Hyprland", 0xF359), ("Docker", 0xE7B0), ("Neovim", 0xF36F), ("Git", 0xE702)],
 }
