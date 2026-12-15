@@ -3,7 +3,7 @@
 <div align="center">
 <p>
   <a href="https://github.com/lidoliver"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/hero-phone.svg" width="100%" align="top" alt="Oliver: bachelor in computer engineering. Linux tools · game addons · retro hardware" /></picture></a>
-  <a href="https://github.com/lidoliver?tab=repositories"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory-phone.svg" width="100%" align="top" alt="Projects on the memory card" /></picture></a>
+  <a href="https://github.com/lidoliver?tab=repositories"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/memory-phone.svg" width="100%" align="top" alt="Projects" /></picture></a>
   <a href="https://github.com/lidoliver"><picture><source media="(min-width: 1012px), (min-width: 600px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/desk.svg" /><img src="https://raw.githubusercontent.com/lidoliver/lidoliver/main/assets/desk-phone.svg" width="100%" align="top" alt="What I'm working on now, and my stack" /></picture></a>
 </p>
 <p>

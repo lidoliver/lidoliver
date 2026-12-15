@@ -150,11 +150,12 @@ def cube(cx: float, cy: float, s: float, tint: str, glow: bool = True) -> str:
 
 
 def frame(x: float, y: float, w: float, h: float, title: str, note: str, code: int) -> str:
+    right = t(x + w - 20, y + 31, note, 12.5, "d", "end") if note else ""
     return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="url(#panel)" stroke="{EDGE}"/>'
             f'<rect x="{x + 18}" y="{y}" width="{w - 36}" height="1" fill="url(#rule)"/>'
             + icon(x + 20, y + 31, code)
             + t(x + 44, y + 31, title, 15, "b")
-            + t(x + w - 20, y + 31, note, 12.5, "d", "end")
+            + right
             + f'<rect x="{x + 20}" y="{y + 46}" width="{w - 40}" height="1" fill="url(#rule)" opacity=".6"/>')
 
 
@@ -508,8 +509,8 @@ def memory_card(saves: list[dict], phone: bool) -> str:
     tile_w = (pw - 40 - (cols - 1) * GAP) / cols
     ph = 62 + rows * TILE_H + (rows - 1) * GAP + 22
     active_n = sum(1 for s in saves if s.get("active"))
-    note = f"slot 1 · {len(saves)} saves · {active_n} active" if active_n else f"slot 1 · {len(saves)} saves"
-    body = [frame(16, 0, pw, ph, "memory card", note, C.ICON_CARD)]
+    note = f"{active_n} active" if active_n else ""
+    body = [frame(16, 0, pw, ph, "projects", note, C.ICON_CARD)]
     for k, p in enumerate(saves):
         r, c = divmod(k, cols)
         # A last row that isn't full is centred under the others.
@@ -612,7 +613,7 @@ def stack_body(x: float, y: float, w: float) -> tuple[str, float]:
 
 
 NOW_HEAD = ("now", "recent activity", C.ICON_NOW)
-STACK_HEAD = ("stack", "what I build with", C.ICON_STACK)
+STACK_HEAD = ("stack", "", C.ICON_STACK)
 LABEL = "What I'm working on now, and the tools I use"
 
 
@@ -652,7 +653,7 @@ def readme(saves: list[dict], rows: list[dict], base: str) -> str:
 <div align="center">
 <p>
   {pair("hero", f"{C.NAME}: {C.TAGLINE}. {C.FOCUS}", PROFILE)}
-  {pair("memory", "Projects on the memory card", f"{PROFILE}?tab=repositories")}
+  {pair("memory", "Projects", f"{PROFILE}?tab=repositories")}
   {pair("desk", "What I'm working on now, and my stack", PROFILE)}
 </p>
 <p>
