@@ -27,7 +27,7 @@
 **Now**
 
 - **LevelLog** (12 commits · 14 Dec): Add Blizzard-style zone-grouped quest tracker and tracked-only World Map pins
-- **FriendLog** (2 commits · 13 Dec): Friend cache and FriendLog window (Social UI style)
+- **FriendLog** (13 Dec): Friend cache and FriendLog window (Social UI style)
 - **omabateq** (25 Nov): Headset on/off shows within seconds; fix a bar missing the headset after reboot
 - **Gruppe11_MOB3000** (19 Nov): Legg til README med prosjektbeskrivelse og eget bidrag
 
